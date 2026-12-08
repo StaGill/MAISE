@@ -23,12 +23,18 @@ and spatial regression through a shared representation of coordinate uncertainty
 
 Create a Python 3.11 environment and follow the [installation guide](docs/installation.md)
 to install PyTorch and the PyG sampler for your platform. Then install MAISE from
-this repository using a GitHub account with repository access:
+this repository:
 
 ```bash
-git clone git@github.com:StaGill/MAISE.git
+git clone https://github.com/StaGill/MAISE.git
 cd MAISE
 python -m pip install '.[map,infer,plot]'
+```
+
+To install without cloning:
+
+```bash
+python -m pip install 'maise[map,infer,plot] @ git+https://github.com/StaGill/MAISE.git'
 ```
 
 For CPU-only MGWR and plotting, install `'.[plot]'`.
