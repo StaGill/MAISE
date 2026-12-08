@@ -1,0 +1,12 @@
+project = "MAISE"
+author = "Qicheng Zhao"
+copyright = "2026, MAISE contributors"
+release = "0.1.0"
+extensions = ["myst_nb", "sphinx.ext.autodoc", "sphinx.ext.napoleon"]
+html_theme = "sphinx_book_theme"
+html_title = "MAISE"
+html_theme_options = {"repository_url": "https://github.com/StaGill/MAISE", "use_repository_button": True}
+nb_execution_mode = "off"
+exclude_patterns = ["_build", "**/.ipynb_checkpoints", "tutorials/tutorial-output"]
+autodoc_member_order = "bysource"
+nitpicky = False

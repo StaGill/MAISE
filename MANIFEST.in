@@ -1,0 +1,6 @@
+include LICENSE README.md CITATION.cff CHANGELOG.md CONTRIBUTING.md
+recursive-include docs *.md *.py *.ipynb
+recursive-include tests *.py
+prune docs/_build
+prune docs/tutorials/tutorial-output
+global-exclude *.py[cod] .DS_Store

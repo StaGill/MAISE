@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using MAISE in your research."
+title: "MAISE: spatial transcriptomics alignment and spatial effect inference"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Qicheng
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/StaGill/MAISE"
+url: "https://github.com/StaGill/MAISE"
